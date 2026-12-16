@@ -14,6 +14,7 @@ Inclui autenticação simplificada via header `userId`, controle de acesso por p
 Além de atender aos requisitos funcionais do domínio de suporte, o projeto foi refatorado para aplicar princípios de **Domain-Driven Design (DDD)**, **Clean Architecture** e **Hexagonal Architecture**, com o objetivo de reduzir acoplamento, melhorar a clareza do modelo de negócio e facilitar evolução, testes e manutenção.
 
 ---
+<img width="5899" height="3826" alt="Diagrama DDD Tático" src="https://github.com/user-attachments/assets/af1d3287-dd2f-4372-9049-e2d68646a6c7" />
 
 ## 🧩 Estrutura Geral do Projeto
 
